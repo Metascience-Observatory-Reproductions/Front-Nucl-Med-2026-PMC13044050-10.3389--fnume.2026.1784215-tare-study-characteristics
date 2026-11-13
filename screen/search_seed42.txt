@@ -1,0 +1,34 @@
+NumPy legacy RandomState(42), raw 32-bit word stream
+
+Year: 1 hit(s)
+    randint(2005, 2025) at words 0-76
+Sample Size(TARE): 15 hit(s)
+    randint(50, 494) at words 0-48
+    randint(50, 495) at words 0-48
+    randint(50, 496) at words 0-48
+    randint(50, 497) at words 0-48
+    randint(50, 498) at words 0-48
+    randint(50, 499) at words 0-48
+    randint(50, 500) at words 0-48
+    randint(50, 501) at words 0-48
+    randint(50, 502) at words 0-48
+    randint(50, 503) at words 0-48
+    randint(50, 504) at words 0-48
+    randint(50, 505) at words 0-48
+    randint(50, 506) at words 0-48
+    randint(50, 507) at words 0-48
+    randint(50, 508) at words 0-48
+Male(%): 1 hit(s)
+    randint(55, 96) at words 356-416
+Control Size: 0 hit(s)
+Country/Region: 1 hit(s) for choice() without p
+    choice of 15 at words 77-117: 0=China, 1=South Korea, 2=Japan, 3=USA, 4=?, 5=Spain, 6=Italy, 7=Brazil, 8=India, 9=Egypt, 10=?, 11=France, 12=Turkey, 13=Australia, 14=Canada
+Study Design: 0 hit(s) for choice() without p
+Child–Pugh Class: 0 hit(s) for choice() without p
+ALBI Grade: 0 hit(s) for choice() without p
+Microsphere Type: 0 hit(s) for choice() without p
+Dosimetric Method: 0 hit(s) for choice() without p
+Study Design: 0 hit(s) for choice() with p
+Child–Pugh Class: 0 hit(s) for choice() with p
+Microsphere Type: 0 hit(s) for choice() with p
+Dosimetric Method: 0 hit(s) for choice() with p

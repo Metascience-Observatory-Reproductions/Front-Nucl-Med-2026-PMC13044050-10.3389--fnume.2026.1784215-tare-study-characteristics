@@ -1,0 +1,41 @@
+row,Study(Year),Year,Country/Region,Study Design,Sample Size(TARE),Control Size,Mean Age(years),Male(%),Child–Pugh Class,ALBI Grade,Microsphere Type,Dosimetric Method
+1,Zhang et al.,2011,France,Retrospective,152,100,64.8,72,A,1,Glass,Voxel-based
+2,Li et al.,2024,Canada,Retrospective,485,245,64.6,94,B,2,Resin,Conventional
+3,Wang et al.,2019,France,Retrospective,398,285,63.0,55,C,3,Glass,Voxel-based
+4,Chen et al.,2015,Italy,Retrospective,320,44,61.6,65,A,1,Glass,Voxel-based
+5,Garcia et al.,2012,France,Retrospective,156,119,54.5,82,C,3,Resin,Conventional
+6,Kim et al.,2011,Turkey,Retrospective,121,242,60.5,79,C,3,Not specified,Conventional
+7,Singh et al.,2023,Brazil,Prospective,238,207,60.9,77,A,1,Resin,Voxel-based
+8,Hernandez et al.,2015,Canada,Retrospective,70,145,58.2,85,A,1,Glass,Voxel-based
+9,Nguyen et al.,2015,Japan,Retrospective,152,290,62.0,84,C,3,Resin,Conventional
+10,Yamamoto et al.,2008,Australia,Retrospective,171,179,65.4,89,B,2,Not specified,Conventional
+11,Kumar et al.,2012,China,Retrospective,264,178,74.3,61,B,2,Glass,Voxel-based
+12,Silva et al.,2007,USA,Retrospective,380,165,64.0,70,B,2,Resin,Conventional
+13,Brown et al.,2006,South Korea,Retrospective,137,164,64.5,80,B,2,Glass,Voxel-based
+14,Jones et al.,2016,Brazil,Retrospective,422,136,62.6,56,B,2,Resin,Voxel-based
+15,Lopez et al.,2010,USA,Retrospective,149,288,51.5,55,C,3,Not specified,Conventional
+16,Patel et al.,2006,South Korea,Retrospective,409,161,62.8,66,B,2,Resin,Conventional
+17,Ivanov et al.,2005,Australia,Retrospective,201,98,63.4,59,C,3,Glass,Voxel-based
+18,Dubois et al.,2016,Spain,Retrospective,180,39,77.8,91,A,1,Glass,Voxel-based
+19,Martinez et al.,2016,Spain,Retrospective,199,136,61.8,86,A,1,Resin,Voxel-based
+20,Liu et al.,2021,Egypt,Retrospective,358,159,64.8,63,C,3,Glass,Voxel-based
+21,Hsu et al.,2014,USA,Retrospective,307,227,62.8,95,A,1,Resin,Voxel-based
+22,Park et al.,2020,Spain,Retrospective,393,278,56.0,89,B,2,Glass,Voxel-based
+23,Rossi et al.,2019,Turkey,Prospective,463,151,69.9,73,B,2,Resin,Voxel-based
+24,Sato et al.,2019,Canada,Retrospective,343,115,67.5,70,A,1,Glass,Voxel-based
+25,Gomez et al.,2023,South Korea,Retrospective,435,284,67.7,57,B,2,Resin,Conventional
+26,Alvarez et al.,2016,Egypt,Retrospective,241,120,57.5,74,B,2,Glass,Voxel-based
+27,Khan et al.,2024,France,Retrospective,493,211,71.4,78,C,3,Resin,Voxel-based
+28,Novak et al.,2007,South Korea,Retrospective,326,256,54.6,87,B,2,Glass,Conventional
+29,Müller et al.,2009,Egypt,Prospective,210,248,66.5,78,B,2,Resin,Conventional
+30,Taylor et al.,2023,Australia,Retrospective,363,207,76.1,65,A,1,Glass,Voxel-based
+31,Wilson et al.,2011,USA,Prospective,71,187,57.1,62,C,3,Not specified,Conventional
+32,Anderson et al.,2013,Australia,Retrospective,302,264,59.6,90,C,3,Resin,Conventional
+33,Schmidt et al.,2011,Canada,Retrospective,285,114,63.6,92,B,2,Glass,Voxel-based
+34,López et al.,2022,Canada,Retrospective,394,128,60.0,94,C,3,Resin,Voxel-based
+35,Costa et al.,2008,Brazil,Prospective,98,291,53.7,74,B,2,Glass,Conventional
+36,Morales et al.,2018,Australia,Retrospective,108,141,63.4,89,C,3,Resin,Conventional
+37,Ibrahim et al.,2022,Italy,Prospective,219,258,56.6,79,A,1,Glass,Voxel-based
+38,Popov et al.,2013,France,Prospective,237,220,65.8,89,B,2,Resin,Voxel-based
+39,Stevens et al.,2006,India,Retrospective,320,128,57.5,79,C,3,Glass,Conventional
+40,Morris et al.,2024,Australia,Retrospective,239,65,72.3,83,A,1,Glass,Conventional
