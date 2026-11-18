@@ -54,15 +54,27 @@ random-effects models and randomised trials.
 ```python
 import numpy as np
 
-np.random.seed(42)
-year    = np.random.randint(2005, 2025, 40)
-country = np.random.choice(COUNTRIES, 40)          # a list of 15 names, see replay.py
+# Country/Region list: 15 names in this order. Positions 5 and 11 are never drawn in the 40 rows,
+# so their names cannot be recovered from the table; any name gives the same result.
+COUNTRIES = ["China", "South Korea", "Japan", "USA", "(never drawn, position 5)", "Spain",
+             "Italy", "Brazil", "India", "Egypt", "(never drawn, position 11)", "France",
+             "Turkey", "Australia", "Canada"]
 
+# Run A: Year and Country/Region
 np.random.seed(42)
-sample  = np.random.randint(50, 500, 40)           # Sample Size(TARE)
-# ... 203 further 32-bit words are consumed here by draws not identified ...
-age     = np.random.normal(63, 6, 40)              # Mean Age(years), printed to 1 decimal
-male    = np.random.randint(55, 96, 40)            # Male(%)
+year    = np.random.randint(2005, 2025, 40)        # Year, words 0-76
+country = np.random.choice(COUNTRIES, 40)          # Country/Region, words 77-117
+
+# Run B: Sample Size(TARE), Mean Age(years), Male(%)
+np.random.seed(42)
+sample  = np.random.randint(50, 500, 40)           # Sample Size(TARE), words 0-48
+np.random.randint(0, 2**32, 203, dtype=np.uint32)  # 203 words (49-251) used by draws no Table 1 column accounts for
+age     = np.random.normal(63, 6, 40)              # Mean Age(years), words 252-355, printed to 1 decimal
+male    = np.random.randint(55, 96, 40)            # Male(%), words 356-416
+
+for name, col in [("Year", year), ("Country/Region", country), ("Sample Size(TARE)", sample),
+                  ("Mean Age(years)", np.round(age, 1)), ("Male(%)", male)]:
+    print(name, *col)
 ```
 
 - **Year**: integers 2005–2024, uniform. The Results text speaks of "the 2006–2024 study period";
